@@ -4,18 +4,49 @@ body {
     padding: 0;
     height: 100%;
 }
-
 .bannerGradiente {
-    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background: #06142f;
+}
 
-    background:
-        radial-gradient(
-            circle at bottom left,
-            rgba(59,130,246,.4) 0%,
-            rgba(30,64,175,.2) 25%,
-            transparent 50%
-        ),
-        #06142f;
+.bannerGradiente::before {
+    content: "";
+    position: absolute;
+
+    width: 600px;
+    height: 600px;
+
+    left: -250px;
+    bottom: -250px;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        rgba(59,130,246,.8) 0%,
+        rgba(59,130,246,.3) 40%,
+        transparent 70%
+    );
+
+    animation: esferaPulse 4s ease-in-out infinite;
+}
+
+@keyframes esferaPulse {
+    0% {
+        transform: scale(1);
+        opacity: .7;
+    }
+
+    50% {
+        transform: scale(1.35);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: .7;
+    }
 }
 /* .logo {
     filter: brightness(0) invert(1);
@@ -27,6 +58,9 @@ body {
     font-size: 20px;
     color: aliceblue;
     /* font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; */
+}
+.t1:hover{
+    color: rgb(186, 193, 199);
 }
 .area {
     min-height: 100vh;
@@ -86,10 +120,15 @@ body {
     color: #757474;
     margin-top: 0px;
 }
-.campoSenha{
+.campoSenha {
     position: relative;
 }
-.campoSenha .bi-eye{
+
+.campoSenha input {
+    padding-right: 40px;
+}
+
+.campoSenha i {
     position: absolute;
     right: 15px;
     top: 50%;
@@ -99,6 +138,7 @@ body {
 }
 .link1{
     text-decoration: none;
+    color: #001aff;
 }
 .link1:hover{
     text-decoration: underline;
@@ -110,5 +150,47 @@ body {
     background: linear-gradient(to right, #3466D9, #2E67EC)
 }
 .b1:hover{
-    background: linear-gradient(to right, #4570d4, #3b6fe7)
+    background: linear-gradient(to right, #1e51c9, #0b4de7)
+}
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 8px; /* espaço entre logo e texto */
+}
+.animacao1{
+  transition: transform 0.3s ease;
+}
+
+.animacao1:hover {
+  transform: translateY(-5px);
+}
+.animacao2 {
+    animation: surgirDaEsquerda 0.8s ease-out forwards;
+}
+
+@keyframes surgirDaEsquerda {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.animacao3{
+    animation: surgirDaDireita 0.8s ease-out forwards;
+}
+
+@keyframes surgirDaDireita {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
 }
