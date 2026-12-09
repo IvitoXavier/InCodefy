@@ -1,0 +1,114 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.bannerGradiente {
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at bottom left,
+            rgba(59,130,246,.4) 0%,
+            rgba(30,64,175,.2) 25%,
+            transparent 50%
+        ),
+        #06142f;
+}
+/* .logo {
+    filter: brightness(0) invert(1);
+} */
+.bg-boda{
+    background: linear-gradient(to right, #003296, #366cd8) !important;
+}
+.t1{
+    font-size: 20px;
+    color: aliceblue;
+    /* font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; */
+}
+.area {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 3rem;
+}
+.texto-area {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+.t2 {
+    font-size: 15px;
+    color: rgb(91, 230, 255);
+    border: 0.12px solid #acacac;
+    border-radius: 30px;
+    background-color: rgba(128, 128, 128, 0.15);
+    backdrop-filter: grayscale(30%);
+}
+.t3{
+    color: aliceblue;
+}
+.azul{
+    color: rgb(91, 230, 255);
+}
+.t4{
+    color: #cccaca;
+}
+.t5{
+    color: #bbbaba;
+    opacity: 0.5;
+}
+.bg{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f1f5f9;
+}
+.cardLogin{
+    background: #ffffff;
+    width: min(90%, 450px);
+    padding: 3rem;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+.t6{
+    color: #001aff;
+}
+.t7{
+    color: #000000;
+    font-size: 40px;
+}
+.t8{
+    color: #757474;
+    margin-top: 0px;
+}
+.campoSenha{
+    position: relative;
+}
+.campoSenha .bi-eye{
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6c757d;
+    cursor: pointer;
+}
+.link1{
+    text-decoration: none;
+}
+.link1:hover{
+    text-decoration: underline;
+}
+.b1{
+    color: #ffffff;
+    border: 0.12px solid;
+    border-radius: 12px;
+    background: linear-gradient(to right, #3466D9, #2E67EC)
+}
+.b1:hover{
+    background: linear-gradient(to right, #4570d4, #3b6fe7)
+}
